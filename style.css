@@ -1,0 +1,28 @@
+body{
+    text-align:center;
+    padding:10px;
+    background-color:rgb(167, 202, 233);
+}
+
+
+#stage{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:50px auto;
+    font-size:100px;
+}
+
+#fightButton{
+    margin:50px auto;
+    padding:5px;
+    border:2px solid black;
+    border-radius:10px;
+    background-color:gold;
+    font-size:30px;
+}
+
+h1{
+    font-size:50px;
+    margin:50px auto;
+}
